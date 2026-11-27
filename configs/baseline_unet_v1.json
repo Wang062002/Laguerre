@@ -1,0 +1,19 @@
+{
+  "protocol": "monuseg_unet_boundary_baseline_v1",
+  "seed": 20261021,
+  "epochs": 100,
+  "batch_size": 8,
+  "num_workers": 4,
+  "learning_rate": 0.0003,
+  "weight_decay": 0.0001,
+  "early_stopping_patience": 15,
+  "model_base_channels": 16,
+  "automatic_mixed_precision": true,
+  "foreground_threshold": 0.5,
+  "boundary_threshold": 0.5,
+  "minimum_instance_size": 10,
+  "selection_metric": "validation_macro_aji_plus",
+  "validation_policy": "seven complete 1000x1000 validation images",
+  "test_policy": "sealed and never loaded during development",
+  "supplemental_holdout_policy": "not used for training or model selection"
+}

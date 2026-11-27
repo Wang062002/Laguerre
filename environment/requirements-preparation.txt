@@ -1,0 +1,7 @@
+# Minimal dependencies for the original advisor E0 script and preparation tests.
+# Exact installed versions are recorded in requirements-preparation.lock.txt.
+numpy
+scipy
+matplotlib
+pillow
+tifffile

@@ -1,0 +1,28 @@
+{
+  "status": "frozen_development_baseline",
+  "protocol": "monuseg_unet_boundary_baseline_v1",
+  "seed": 20261021,
+  "checkpoint_epoch": 23,
+  "checkpoint": "/media/Jiali_Wang/Data/cells-laguerre/runs/baselines/unet_boundary_v1/seed20261021/best.pt",
+  "training": {
+    "source_images": 23,
+    "patches": 1127,
+    "patch_size": 256,
+    "stride": 128,
+    "early_stopping_epoch": 38
+  },
+  "validation": {
+    "complete_images": 7,
+    "foreground_threshold": 0.5,
+    "boundary_threshold": 0.6,
+    "minimum_instance_size": 5,
+    "macro_dice": 0.8384602545299058,
+    "macro_aji_plus": 0.6585728539902361,
+    "macro_pq": 0.5803059994510171,
+    "macro_detection_quality": 0.7453478871158564,
+    "macro_segmentation_quality": 0.773562152319345
+  },
+  "selection_note": "Checkpoint and postprocessing were selected on the seven-image validation set.",
+  "test_policy": "sealed until all compared methods and hyperparameters are frozen",
+  "supplemental_holdout_policy": "not used for training or model selection"
+}

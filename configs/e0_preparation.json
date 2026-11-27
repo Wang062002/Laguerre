@@ -1,0 +1,14 @@
+{
+  "stage": "preparation_only",
+  "primary_dataset": "monuseg",
+  "extension_dataset": "puma",
+  "label_contract": {"ndim": 2, "background": 0, "instance_ids": "positive integers"},
+  "advisor_demo": {"iou_thr": 0.5, "min_area": 10},
+  "formal_e0_ready": false,
+  "formal_e0_blockers": [
+    "official data not yet audited",
+    "grouped splits not yet created",
+    "baseline predictions unavailable",
+    "cluster bootstrap and full-image IoU need separate audited implementation"
+  ]
+}

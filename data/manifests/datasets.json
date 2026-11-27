@@ -1,0 +1,27 @@
+{
+  "status": "not_downloaded_or_audited",
+  "datasets": [
+    {
+      "name": "MoNuSeg",
+      "role": "primary",
+      "official_page": "https://monuseg.grand-challenge.org/Data/",
+      "raw_directory": "data/raw/monuseg",
+      "source_version": null,
+      "license_verified": false,
+      "downloaded_files": [],
+      "patient_or_slide_mapping_verified": false,
+      "split_file": null
+    },
+    {
+      "name": "PUMA",
+      "role": "extension",
+      "official_page": "https://puma.grand-challenge.org/dataset/",
+      "raw_directory": "data/raw/puma",
+      "source_version": null,
+      "license_verified": false,
+      "downloaded_files": [],
+      "patient_or_slide_mapping_verified": false,
+      "split_file": null
+    }
+  ]
+}

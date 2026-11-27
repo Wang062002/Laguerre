@@ -1,0 +1,14 @@
+numpy
+scipy
+matplotlib
+pillow
+tifffile
+imagecodecs
+scikit-image
+pandas
+pyyaml
+tqdm
+pytest
+tensorboard
+einops
+timm
